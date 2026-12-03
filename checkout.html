@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabby — Checkout</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.png" sizes="128x128">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/icon.svg" alt="" width="28" height="28">Tabby</a>
+    <nav class="nav" aria-label="Site"><a href="/#features">Features</a><a href="/tutorials/">Tutorials</a><a href="/#pricing">Pricing</a><a href="/toby-alternative.html">vs Toby</a><a href="/onetab-alternative.html">vs OneTab</a></nav>
+    <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Add to Chrome</a>
+  </div>
+</header>
+<main id="main" class="small-page">
+<div class="wrap narrow">
+<div class="box">
+<h1>Get Tabby Pro</h1>
+<p id="msg" class="muted" aria-live="polite">Opening secure checkout…</p>
+<div id="choose" hidden>
+  <div class="choice">
+    <button type="button" id="pay-vietqr"><strong>Chuyển khoản VietQR · <span id="vnd-price"></span></strong><span>Quét mã bằng app ngân hàng, MoMo hoặc ZaloPay. Pro bật ngay khi tiền về.</span></button>
+    <button type="button" id="pay-card"><strong>Thẻ quốc tế · <span id="usd-price"></span></strong><span>Visa, Mastercard, Apple Pay, Google Pay, qua Creem.</span></button>
+  </div>
+</div>
+<div id="vietqr" hidden>
+  <div class="qr">
+    <div class="code" id="qr-code" role="img" aria-label="Mã VietQR để chuyển khoản"></div>
+    <div>
+      <dl>
+        <dt>Số tiền</dt><dd id="qr-amount"></dd>
+        <dt>Người nhận</dt><dd id="qr-name"></dd>
+        <dt>Số tài khoản</dt><dd id="qr-account"></dd>
+        <dt>Nội dung</dt><dd id="qr-note"></dd>
+      </dl>
+      <p class="muted">Giữ nguyên số tiền và nội dung. Mã còn hiệu lực <span id="qr-left">30:00</span>.</p>
+      <p><a class="btn" id="qr-open" href="https://pay.payos.vn" target="_blank" rel="noopener" hidden>Mở trang thanh toán trên điện thoại</a></p>
+    </div>
+  </div>
+  <p id="qr-status" aria-live="polite">Đang chờ tiền về… Trang này tự chuyển khi xong.</p>
+</div>
+<p class="muted" id="who">Payments are processed by our reseller Creem (creem.io), the Merchant of Record. 30-day money-back guarantee.</p>
+<p><button id="open" class="btn primary" type="button" hidden>Open checkout</button></p>
+</div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><img src="/img/icon.svg" alt="" width="28" height="28">Tabby</a>
+        <p style="margin-top:14px;max-width:34ch">The free, private tab manager. Made by Nguyen Huu Tai · Contact: <a href="mailto:tainh.work@gmail.com">tainh.work@gmail.com</a></p>
+        <p class="langs" style="margin-top:14px">English · <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文</a></p>
+      </div>
+      <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><ul><li><a href="/#features">Features</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/tutorials/">Tutorials</a></li><li><a href="/#faq">FAQ</a></li></ul></nav>
+      <nav aria-labelledby="f-guides"><h2 id="f-guides">Guides</h2><ul><li><a href="/toby-alternative.html">Toby alternative</a></li><li><a href="/onetab-alternative.html">OneTab alternative</a></li><li><a href="/save-all-tabs-chrome.html">Save all tabs in Chrome</a></li><li><a href="/auto-group-tabs-chrome.html">Auto-group tabs in Chrome</a></li><li><a href="/chrome-vertical-tabs.html">Chrome vertical tabs</a></li><li><a href="/session-buddy-alternative.html">Session Buddy alternative</a></li><li><a href="/workona-alternative.html">Workona alternative</a></li></ul></nav>
+      <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="/terms.html">Terms</a></li><li><a href="/refund.html">Refunds</a></li><li><a href="/privacy.html">Privacy</a></li></ul></nav>
+    </div>
+    <div class="foot-small">
+      <p>No analytics on this site.</p>
+    </div>
+  </div>
+</footer>
+<script src="pay-config.js"></script>
+<script type="module">
+import { renderSVG } from './vendor/uqr-0.1.3.mjs';
+
+// Opened from Tabby's Pro page: ?plan=monthly|yearly|founding&install=<random install id>.
+// The license server creates a Creem checkout for this install and we go there. In Vietnam
+// (Phase 40), a year or founding member can be paid by VietQR bank transfer through payOS.
+const q = new URLSearchParams(location.search);
+const plan = q.get('plan') || 'monthly';
+const install = q.get('install') || '';
+const api = TABBY_PAY.licenseApi;
+// Bought on the website (33.H1): no install to turn on, so the thanks page leads with the key.
+try { if (install) sessionStorage.removeItem('tabbySiteBuy'); else if (!q.get('vietqr')) sessionStorage.setItem('tabbySiteBuy', '1'); } catch {}
+const $ = (id) => document.getElementById(id);
+const msg = $('msg');
+const btn = $('open');
+const vnd = (n) => `${n.toLocaleString('vi-VN')}đ`;
+const USD = { yearly: '$29 / năm', founding: '$49 · trọn đời' };
+
+function creem() {
+  $('choose').hidden = true;
+  msg.textContent = 'Opening secure checkout…';
+  fetch(`${api}/checkout`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ plan, install }),
+  })
+    .then((r) => r.json())
+    .then((d) => {
+      if (d.url) return location.assign(d.url);
+      msg.textContent =
+        d.error === 'sold-out'
+          ? 'Founding member is sold out. Pro is still available monthly or yearly.'
+          : d.error === 'closed'
+            ? 'Paid plans open soon. Until then, every new install gets a free 14-day Pro trial.'
+            : 'Checkout could not open. Please try again in a moment.';
+      btn.hidden = d.error === 'sold-out' || d.error === 'closed';
+    })
+    .catch(() => {
+      msg.textContent = 'Checkout could not open. Check your connection and try again.';
+      btn.hidden = false;
+    });
+}
+btn.onclick = creem;
+
+/** Waits for the transfer: the server asks payOS too, so a lost webhook still ends here. */
+function wait(ref, expiresAt) {
+  try { sessionStorage.setItem('tabbyVietqr', ref); } catch {}
+  const status = $('qr-status');
+  const tick = () => {
+    const left = Math.max(0, (expiresAt ?? 0) - Date.now());
+    const m = Math.floor(left / 60000);
+    const s = Math.floor((left % 60000) / 1000);
+    $('qr-left').textContent = `${m}:${String(s).padStart(2, '0')}`;
+  };
+  if (expiresAt) { tick(); setInterval(tick, 1000); }
+  let tries = 0;
+  (function poll() {
+    fetch(`${api}/vietqr/order?ref=${encodeURIComponent(ref)}`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (d.status === 'paid') {
+          try { sessionStorage.removeItem('tabbyVietqr'); } catch {}
+          return location.assign(`thanks.html?ref=${encodeURIComponent(ref)}&via=vietqr`);
+        }
+        if (d.status === 'short')
+          status.textContent = `Đã nhận một phần, còn thiếu ${vnd(d.left)}. Hãy gửi email cho chúng tôi để được hỗ trợ.`;
+        if (d.status === 'unknown') {
+          status.textContent = 'Không tìm thấy đơn này. Hãy tạo mã mới.';
+          return;
+        }
+        // Every 3 s for 40 minutes, then less often.
+        setTimeout(poll, ++tries < 800 ? 3000 : 15000);
+      })
+      .catch(() => setTimeout(poll, 5000));
+  })();
+}
+
+function vietqr() {
+  $('choose').hidden = true;
+  msg.textContent = 'Đang tạo mã VietQR…';
+  fetch(`${api}/vietqr/order`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ plan, install }),
+  })
+    .then((r) => r.json())
+    .then((d) => {
+      if (!d.qrCode) {
+        msg.textContent =
+          d.error === 'sold-out'
+            ? 'Suất founding member đã hết. Gói năm vẫn còn.'
+            : 'Chưa tạo được mã. Thử lại sau ít phút, hoặc trả bằng thẻ.';
+        $('choose').hidden = false;
+        return;
+      }
+      msg.textContent = 'Quét mã dưới đây bằng app ngân hàng, MoMo hoặc ZaloPay.';
+      $('qr-code').innerHTML = renderSVG(d.qrCode, { border: 0 });
+      $('qr-amount').textContent = vnd(d.amount);
+      $('qr-name').textContent = d.accountName;
+      $('qr-account').textContent = d.accountNumber;
+      $('qr-note').textContent = d.description;
+      if (d.checkoutUrl) Object.assign($('qr-open'), { href: d.checkoutUrl, hidden: false });
+      $('who').textContent = 'Chuyển khoản qua payOS (VietQR) vào tài khoản của Tabby. Hoàn tiền trong 30 ngày: gửi email cho chúng tôi.';
+      $('vietqr').hidden = false;
+      wait(d.ref, d.expiresAt);
+    })
+    .catch(() => {
+      msg.textContent = 'Chưa tạo được mã. Kiểm tra kết nối rồi thử lại, hoặc trả bằng thẻ.';
+      $('choose').hidden = false;
+    });
+}
+
+// Back from payOS's own page (returnUrl), or a reload while waiting: keep waiting for that order.
+const back = q.get('vietqr') || (() => { try { return sessionStorage.getItem('tabbyVietqr'); } catch { return null; } })();
+// The extension's Pro page says how to pay (Phase 41): pay=vietqr goes straight to the QR, pay=card
+// straight to the card checkout. Without it, a Vietnamese language or a Vietnam time zone asks.
+const pay = q.get('pay');
+const vnZone = (() => { try { return /^Asia\/(Ho_Chi_Minh|Saigon)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone); } catch { return false; } })();
+const inVietnam = pay === 'vietqr' || (pay !== 'card' && (vnZone || (navigator.languages || [navigator.language]).some((l) => /^vi\b/i.test(l))));
+if (back) {
+  document.documentElement.lang = 'vi';
+  document.querySelector('h1').textContent = 'Mua Tabby Pro';
+  msg.textContent = 'Đang kiểm tra khoản chuyển…';
+  $('vietqr').hidden = false;
+  document.querySelector('#vietqr .qr').hidden = true;
+  wait(back);
+} else if (inVietnam && (plan === 'yearly' || plan === 'founding')) {
+  fetch(`${api}/vietqr`)
+    .then((r) => r.json())
+    .then((d) => {
+      const price = d.open && d.prices?.[plan];
+      if (!price) return creem();
+      document.documentElement.lang = 'vi';
+      document.querySelector('h1').textContent = 'Mua Tabby Pro';
+      $('vnd-price').textContent = plan === 'founding' ? `${vnd(price)} · trọn đời` : `${vnd(price)} / năm`;
+      $('usd-price').textContent = USD[plan];
+      msg.textContent = 'Chọn cách trả:';
+      $('who').textContent = 'Thẻ quốc tế do Creem (creem.io) xử lý. Hoàn tiền trong 30 ngày với cả hai cách.';
+      $('pay-vietqr').onclick = vietqr;
+      $('pay-card').onclick = creem;
+      if (pay === 'vietqr') return vietqr();
+      $('choose').hidden = false;
+      $('pay-vietqr').focus();
+    })
+    .catch(creem);
+} else {
+  creem();
+}
+</script>
+</body>
+</html>

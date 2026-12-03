@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tabby.taewoo.me/sitemap.xml
+Sitemap: https://tabby.taewoo.me/sitemap-video.xml

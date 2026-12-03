@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabby：無料のタブ管理拡張機能｜Chrome・Firefox でタブを保存</title>
+<meta name="description" content="Chrome・Firefox 用の無料タブ管理拡張機能。ワンクリックですべてのタブを保存して閉じ、履歴から日付ごとに開き直せます。40 個のタブも 1 分で整理、タブの自動グループ化も。アカウント不要です。">
+<link rel="canonical" href="https://tabby.taewoo.me/ja/">
+<link rel="alternate" hreflang="en" href="https://tabby.taewoo.me/">
+<link rel="alternate" hreflang="vi" href="https://tabby.taewoo.me/vi/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://tabby.taewoo.me/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://tabby.taewoo.me/ja/">
+<link rel="alternate" hreflang="ko" href="https://tabby.taewoo.me/ko/">
+<link rel="alternate" hreflang="x-default" href="https://tabby.taewoo.me/">
+<meta name="theme-color" content="#4F46E5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tabby Tab Manager">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:url" content="https://tabby.taewoo.me/ja/">
+<meta property="og:title" content="Tabby：無料のタブ管理拡張機能｜Chrome・Firefox でタブを保存">
+<meta property="og:description" content="タブを全部閉じても、何もなくしません。「すべて保存して閉じる」が各ウィンドウを片づけ、履歴は毎日の記録を残し、「元に戻す」でいつでも元どおり。アカウント不要で、データはお使いのデバイスに残ります。">
+<meta property="og:image" content="https://tabby.taewoo.me/img/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="タブを全部閉じても、何もなくしません。Tabby のホームの「今日」カード：39 個のタブが開いていて、「整理」と「すべて保存して閉じる」のボタン。Chrome と Firefox で無料、アカウント不要。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tabby：無料のタブ管理拡張機能｜Chrome・Firefox でタブを保存">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/icon.png" sizes="128x128">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" as="image" imagesrcset="../img/shot-today-640.webp 640w, ../img/shot-today.webp 1280w, ../img/shot-today-1920.webp 1920w" imagesizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tabby.taewoo.me/#website",
+      "url": "https://tabby.taewoo.me/",
+      "name": "Tabby Tab Manager",
+      "alternateName": "Tabby",
+      "publisher": { "@id": "https://tabby.taewoo.me/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tabby.taewoo.me/ja/#webpage",
+      "url": "https://tabby.taewoo.me/ja/",
+      "name": "Tabby：無料のタブ管理拡張機能｜Chrome・Firefox でタブを保存",
+      "description": "Chrome・Firefox 用の無料タブ管理拡張機能。ワンクリックですべてのタブを保存して閉じ、履歴から日付ごとに開き直せます。40 個のタブも 1 分で整理、タブの自動グループ化も。アカウント不要です。",
+      "inLanguage": "ja",
+      "isPartOf": { "@id": "https://tabby.taewoo.me/#website" },
+      "about": { "@id": "https://tabby.taewoo.me/#app" },
+      "primaryImageOfPage": "https://tabby.taewoo.me/img/hero-1-today.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tabby.taewoo.me/#app",
+      "name": "Tabby Tab Manager",
+      "alternateName": ["Tabby", "Tabby – タブ管理：タブを保存してメモリを節約"],
+      "description": "Chrome と Firefox で使える、無料でプライバシーを守るタブ管理ツール。ワンクリックですべてのタブを保存して閉じ、各ウィンドウをあるべき場所に保存します。履歴から日付ごとにどのセッションも開き直せ、開いているタブを 1 分で整理でき、どの操作も元に戻せます。閉じたウィンドウは 14 日間復元でき、タブをスリープさせてメモリを解放できます。アカウント不要で、データはお使いのデバイスに残ります。",
+      "inLanguage": "ja",
+      "url": "https://tabby.taewoo.me/ja/",
+      "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "Tab manager",
+      "operatingSystem": "Chrome, Edge, Brave, Arc, Firefox 140+",
+      "softwareVersion": "1.4.2",
+      "image": "https://tabby.taewoo.me/img/og-1200x630.png",
+      "screenshot": "https://tabby.taewoo.me/img/hero-1-today.png",
+      "downloadUrl": "https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc",
+      "installUrl": [
+        "https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc",
+        "https://addons.mozilla.org/firefox/addon/tabby-tab-manager/"
+      ],
+      "author": { "@id": "https://taewoo.me/#person" },
+      "publisher": { "@id": "https://tabby.taewoo.me/#org" },
+      "offers": [
+        { "@type": "Offer", "name": "無料", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Pro 月額", "price": "4", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "4", "priceCurrency": "USD", "billingDuration": "P1M" } },
+        { "@type": "Offer", "name": "Pro 年額", "price": "29", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "29", "priceCurrency": "USD", "billingDuration": "P1Y" } },
+        { "@type": "Offer", "name": "創設メンバー（永久）", "price": "49", "priceCurrency": "USD" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tabby.taewoo.me/ja/#faq",
+      "inLanguage": "ja",
+      "isPartOf": { "@id": "https://tabby.taewoo.me/ja/#webpage" },
+      "mainEntity": [
+        { "@type": "Question", "name": "Tabby とは？", "acceptedAnswer": { "@type": "Answer", "text": "Tabby は、Chrome、Edge、Brave、Arc、Firefox で使える無料のタブ管理拡張機能です。新しいタブのページを、開いているタブと保存したリンクがそろう場所に変えるので、タブを閉じても失いません。" } },
+        { "@type": "Question", "name": "Tabby は無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。保存できるタブ・コレクション・スペースは無制限で、すべて保存して閉じる、履歴、元に戻す、整理、Magic Group、閉じたウィンドウの復元、スリープ、インポートはすべて無料、アカウントも不要です。Tabby Pro（月額 $4 または年額 $29、カード登録なしで 14 日間の無料体験あり）では、さらに 23 のテーマ（全 29）、サイトの種類ごとにまとめて同じアプリのタブを専用のグループにするスマートグループ化（Chrome）、整理からコレクションへの直接保存、無制限のスペースでのウィンドウ切り替え（無料プランは 5 つまで）が使えます。" } },
+        { "@type": "Question", "name": "アカウントは必要ですか？タブはどこに保存されますか？", "acceptedAnswer": { "@type": "Answer", "text": "アカウントは不要です。保存したものはすべて、お使いのデバイスのブラウザ内（IndexedDB と拡張機能のストレージ）にだけ保存されます。Tabby がタブやリンク、閲覧内容をどこかに送ることはなく、サイトにも拡張機能にもアクセス解析はありません。" } },
+        { "@type": "Question", "name": "Toby や OneTab から乗り換えるには？", "acceptedAnswer": { "@type": "Answer", "text": "Toby（.json）または OneTab（.txt）からデータをエクスポートし、Tabby のようこそ画面か 設定 → データ でそのファイルをインポートします。ブラウザのブックマーク（.html）も使えます。コレクションとリンクは数秒で移せます。" } },
+        { "@type": "Question", "name": "間違えて閉じたウィンドウを元に戻せますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Tabby は閉じたウィンドウとタブを、ブラウザがクラッシュしたあとでも 14 日間保管します。履歴を開いて「復元」をクリックすれば、ウィンドウ全体が戻ります。「すべて保存して閉じる」の記録も日付ごとに履歴に残り、⌘Z（Ctrl+Z）で直前の操作を元に戻せます。" } },
+        { "@type": "Question", "name": "Tabby でメモリを節約できますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。スリープを使うと、使っていないタブをワンクリックでスリープさせ、どれだけメモリが戻ったかを表示します（Chrome）。チャットアプリなど、選んだサイトはスリープさせずにおけます。" } },
+        { "@type": "Question", "name": "保存したタブをバックアップできますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。いつでもバックアップをエクスポートできるほか、設定で毎日または毎週の自動バックアップをオンにできます。バックアップは Tabby のファイル、またはどのブラウザにもインポートできるブックマークファイルです。" } },
+        { "@type": "Question", "name": "Firefox で使える Toby や OneTab の代わりはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Tabby は Chrome だけでなく Firefox 140 以降（Firefox アドオンから）でも同じ無料機能で動き、Toby（.json）や OneTab（.txt）のエクスポートもインポートできます。" } },
+        { "@type": "Question", "name": "Tabby 1.4 の新機能は？", "acceptedAnswer": { "@type": "Answer", "text": "1.4.2 では、Pro のスマートグループ化が、Analytics や Drive など同じアプリのタブが 2 つ以上あると専用のタブグループにまとめるようになり、見分けられるサイトも増えました。1.4 では、ホームの「今日」に開いているタブの数と整理するとよいものが、ボタンひとつと一緒に表示されます。すべて保存して閉じるは、各ウィンドウを自分のスペース、同じサイトがあるスペース、または「未整理」に保存します。履歴には「すべて保存」が日付ごとに残り、⌘Z で直前の操作を元に戻せます。整理はページで開いて保存済みのタブを閉じ、コレクションにはぴったりのアイコンが付きます。" } },
+        { "@type": "Question", "name": "どのブラウザで使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "Chrome、Edge、Brave、Arc（Chrome ウェブストアから）と、Firefox 140 以降（Firefox アドオンから）で使えます。Safari にはまだ対応していません。" } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js" defer></script>
+<script src="../home.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">メインコンテンツへ移動</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../img/icon.svg" alt="" width="28" height="28">Tabby</a>
+    <nav class="nav" aria-label="サイト"><a href="#features">機能</a><a href="../tutorials/">チュートリアル</a><a href="#pricing">料金</a><a href="#faq">よくある質問</a><a href="#install">インストール</a></nav>
+    <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome に追加</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <a class="new-pill" href="#vertical-tabs"><b>新機能</b>Chrome の縦型タブに対応</a>
+      <h1 id="hero-title"><span class="eyebrow">Tabby – Chrome・Firefox 用の無料タブ管理ツール<span class="sr-only">：</span></span> <span class="display"><span class="w" style="--i:0">タブを全部閉じても、</span><wbr><span class="shimmer w" style="--i:1">何もなくしません。</span></span></h1>
+      <p class="lede">新しいタブを開くと、いま開いているタブと、まとめて片づけるボタンが表示されます。ウィンドウはそれぞれの場所に保存され、毎日の記録が残り、「元に戻す」でいつでも元どおりです。</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome に追加</a>
+        <a class="btn" href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox に追加</a>
+      </div>
+      <p class="fine"><span>無料</span><span>アカウント不要</span><span>データはこのデバイスに保存</span></p>
+    </div>
+    <section class="showcase" aria-label="Tabby のスクリーンショット">
+      <div class="seg" role="tablist" aria-label="スクリーンショット">
+        <button type="button" role="tab" id="hero-tab-1" aria-controls="hero-slide-1" aria-selected="true" tabindex="0">今日</button>
+        <button type="button" role="tab" id="hero-tab-2" aria-controls="hero-slide-2" aria-selected="false" tabindex="-1">すべて保存</button>
+        <button type="button" role="tab" id="hero-tab-3" aria-controls="hero-slide-3" aria-selected="false" tabindex="-1">履歴</button>
+        <button type="button" role="tab" id="hero-tab-4" aria-controls="hero-slide-4" aria-selected="false" tabindex="-1">テーマ</button>
+      </div>
+      <div class="stage">
+        <div class="track" id="hero-track">
+          <div class="slide" role="tabpanel" id="hero-slide-1" aria-labelledby="hero-tab-1" data-caption="開いているタブは 39 個。「今日」が整理の内容を先に教えてくれて、ボタンはひとつだけ"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">新しいタブ</span></div><img src="../img/shot-today.webp" srcset="../img/shot-today-640.webp 640w, ../img/shot-today.webp 1280w, ../img/shot-today-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="Tabby のホームの「今日」：1 つのウィンドウで 39 個のタブが開いていて、「整理で 4 個のタブを閉じます」と表示。「整理」と「すべて保存して閉じる」のボタン、その下にコレクションと「開いているタブ」の列" width="1280" height="800" fetchpriority="high"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-2" aria-labelledby="hero-tab-2" data-caption="すべて保存して閉じる：どのタブもあるべき場所に保存。元に戻すこともできます"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">新しいタブ</span></div><img src="../img/shot-saved.webp" srcset="../img/shot-saved-640.webp 640w, ../img/shot-saved.webp 1280w, ../img/shot-saved-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="「すべて保存して閉じる」のあと：開いているタブは 0 個。「39 個のタブを閉じました · Website redesign に保存」というメッセージと「元に戻す」" width="1280" height="800" loading="lazy"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-3" aria-labelledby="hero-tab-3" data-caption="履歴には「すべて保存」が日付ごとに残ります。「もう一度開く」で元どおり"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">新しいタブ</span></div><img src="../img/shot-history.webp" srcset="../img/shot-history-640.webp 640w, ../img/shot-history.webp 1280w, ../img/shot-history-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="日付ごとの履歴：今日、Website redesign ウィンドウを「すべて保存」した記録。38 個のタブの一覧と「もう一度開く」" width="1280" height="800" loading="lazy"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-4" aria-labelledby="hero-tab-4" data-caption="29 のテーマ、うち 6 つは無料（写真は Zen Garden）"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">新しいタブ</span></div><img src="../img/shot-zen.webp" srcset="../img/shot-zen-640.webp 640w, ../img/shot-zen.webp 1280w, ../img/shot-zen-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="Zen Garden テーマの Tabby のホーム：あたたかい紙のような見た目で、「今日」カード、「あとでから」、カード表示のコレクション" width="1280" height="800" loading="lazy"></div></div>
+        </div>
+      </div>
+      <p class="caption" id="hero-caption" aria-live="polite">開いているタブは 39 個。「今日」が整理の内容を先に教えてくれて、ボタンはひとつだけ</p>
+    </section>
+  </section>
+
+  <div class="proof">
+    <span><span class="stars" aria-hidden="true">★★★★★</span><a href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc/reviews">Chrome ウェブストア</a>で <b>5.0</b></span>
+    <span>Chrome、Edge、Brave、Arc、Firefox に対応</span>
+    <span>アカウント不要、アクセス解析なし</span>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-view"><div class="mq-track"><span class="mq-chip" style="--c:#3B82F6;--w:38px"><i>H</i><b></b></span><span class="mq-chip" style="--c:#EF4444;--w:55px"><i>M</i><b></b></span><span class="mq-chip" style="--c:#10B981;--w:72px"><i>T</i><b></b></span><span class="mq-chip" style="--c:#F59E0B;--w:43px"><i>D</i><b></b></span><span class="mq-chip" style="--c:#7C3AED;--w:60px"><i>C</i><b></b></span><span class="mq-chip" style="--c:#0EA5E9;--w:77px"><i>F</i><b></b></span><span class="mq-chip" style="--c:#EC4899;--w:48px"><i>P</i><b></b></span><span class="mq-chip" style="--c:#64748B;--w:65px"><i>R</i><b></b></span><span class="mq-chip" style="--c:#22C55E;--w:82px"><i>S</i><b></b></span><span class="mq-chip" style="--c:#F97316;--w:53px"><i>B</i><b></b></span><span class="mq-chip" style="--c:#3B82F6;--w:38px"><i>H</i><b></b></span><span class="mq-chip" style="--c:#EF4444;--w:55px"><i>M</i><b></b></span><span class="mq-chip" style="--c:#10B981;--w:72px"><i>T</i><b></b></span><span class="mq-chip" style="--c:#F59E0B;--w:43px"><i>D</i><b></b></span><span class="mq-chip" style="--c:#7C3AED;--w:60px"><i>C</i><b></b></span><span class="mq-chip" style="--c:#0EA5E9;--w:77px"><i>F</i><b></b></span><span class="mq-chip" style="--c:#EC4899;--w:48px"><i>P</i><b></b></span><span class="mq-chip" style="--c:#64748B;--w:65px"><i>R</i><b></b></span><span class="mq-chip" style="--c:#22C55E;--w:82px"><i>S</i><b></b></span><span class="mq-chip" style="--c:#F97316;--w:53px"><i>B</i><b></b></span></div></div>
+    <span class="mq-pill"><img src="/img/icon.svg" alt="" width="18" height="18">Tabby</span>
+  </div>
+
+  <section class="sec band vt" id="vertical-tabs" aria-labelledby="vt-title">
+    <div class="wrap vt-grid">
+      <div class="vt-copy reveal">
+        <span class="kicker">Chrome の縦型タブに対応</span>
+        <h2 class="title" id="vt-title">縦に並んだタブを、<wbr>自動で整理。</h2>
+        <p class="sub">Chrome ではタブを左側に縦一列で表示できます。Tabby はその裏で働き、開いているタブを名前付きの Chrome タブグループにまとめます。</p>
+        <ul class="vt-points"><li><b>Magic Group <span class="tag">無料</span></b>ひとつの作業のタブを、「Tokyo」のような名前付きのタブグループにまとめます。</li><li><b>スマートグループ化 <span class="tag pro">Pro</span></b>サイトの種類（メール、チャット、動画など）や、Drive のようなアプリごとにまとめます。残りは最後のグレーの「その他」へ。</li><li><b>このデバイスの中で</b>グループ分けはブラウザの中で行われ、「元に戻す」でタブを元どおりにできます。</li></ul>
+        <p class="vt-link"><a class="go" href="../auto-group-tabs-chrome.html">タブを自動でグループ化する方法</a> <span class="muted-l">（英語）</span></p>
+      </div>
+      <div class="vt-frame reveal">
+        <div class="vt-win" role="img" aria-label="縦に並んだ開いているタブが、名前付きのタブグループにまとまっていく様子：Tokyo、Mail、Chat、Drive、そして最後にグレーの「その他」。">
+          <div class="vt-bar"><span class="lights"><i></i><i></i><i></i></span></div>
+          <div class="vt-side">
+            <div class="vt-list">
+<div class="vt-grp" style="--yg:0;--gc:#8AB4F8;--i:0"><span>Tokyo</span><em>4</em></div>
+<div class="vt-tab" style="--yg:1;--ym:1;--gc:#8AB4F8;--i:1"><i style="--c:#3B82F6">H</i><span>Hotels in Shinjuku</span></div>
+<div class="vt-tab" style="--yg:2;--ym:5;--gc:#8AB4F8;--i:2"><i style="--c:#EF4444">A</i><span>Shibuya apartment</span></div>
+<div class="vt-tab" style="--yg:3;--ym:11;--gc:#8AB4F8;--i:3"><i style="--c:#10B981">T</i><span>Things to do in Tokyo</span></div>
+<div class="vt-tab" style="--yg:4;--ym:7;--gc:#8AB4F8;--i:4"><i style="--c:#0EA5E9">F</i><span>Flights to Tokyo</span></div>
+<div class="vt-grp" style="--yg:5;--gc:#F28B82;--i:5"><span>Mail</span><em>2</em></div>
+<div class="vt-tab" style="--yg:6;--ym:0;--gc:#F28B82;--i:6"><i style="--c:#EA4335">M</i><span>Inbox (24)</span></div>
+<div class="vt-tab" style="--yg:7;--ym:6;--gc:#F28B82;--i:7"><i style="--c:#EA4335">M</i><span>Re: Q1 plan draft</span></div>
+<div class="vt-grp" style="--yg:8;--gc:#81C995;--i:8"><span>Chat</span><em>2</em></div>
+<div class="vt-tab" style="--yg:9;--ym:2;--gc:#81C995;--i:9"><i style="--c:#7C3AED">C</i><span>#design-crit</span></div>
+<div class="vt-tab" style="--yg:10;--ym:9;--gc:#81C995;--i:10"><i style="--c:#22C55E">C</i><span>Team chat</span></div>
+<div class="vt-grp" style="--yg:11;--gc:#FDD663;--i:11"><span>Drive</span><em>2</em></div>
+<div class="vt-tab" style="--yg:12;--ym:4;--gc:#FDD663;--i:12"><i style="--c:#F59E0B">D</i><span>Q1 plan</span></div>
+<div class="vt-tab" style="--yg:13;--ym:10;--gc:#FDD663;--i:13"><i style="--c:#F59E0B">D</i><span>Launch deck</span></div>
+<div class="vt-grp fold" style="--yg:14;--gc:#BDC1C6;--i:14"><span>その他</span><em>3</em></div>
+<div class="vt-tab fold" style="--yg:14;--ym:3;--gc:#BDC1C6;--i:15"><i style="--c:#64748B">R</i><span>Desk lamp reviews</span></div>
+<div class="vt-tab fold" style="--yg:14;--ym:8;--gc:#BDC1C6;--i:16"><i style="--c:#A16207">P</i><span>Pour-over guide</span></div>
+<div class="vt-tab fold" style="--yg:14;--ym:12;--gc:#BDC1C6;--i:17"><i style="--c:#475569">W</i><span>History of print</span></div>
+            </div>
+            <div class="vt-undo"><span>元に戻す</span></div>
+          </div>
+          <div class="vt-page"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band lav" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="features-title">Tabby でできること</h2>
+        <p class="sub">それぞれ短い動画で紹介しています：<a href="../tutorials/">Tabby のチュートリアル一覧</a>（英語）</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-violet w12 wide reveal">
+          <div class="txt">
+            <h3>すべて保存して閉じる</h3>
+            <p>各ウィンドウは自分のスペース、同じサイトがあるスペース、または「未整理」へ。「元に戻す」で元どおりです。</p>
+            <a class="go" href="../tutorials/close-tabs-without-losing-them.html">使い方を見る（1:55）</a>
+          </div>
+          <div class="shot"><div class="win"><img src="../img/crop-saved.webp" srcset="../img/crop-saved-640.webp 640w, ../img/crop-saved.webp 1376w" sizes="(max-width:680px) 90vw, 700px" alt="「すべて保存して閉じる」のあと：ウィンドウは「From windows」コレクションとして保存され、「39 個のタブを閉じました · Website redesign に保存」と「元に戻す」" width="1376" height="1536" loading="lazy" style="object-position:bottom left"></div></div>
+        </article>
+        <article class="tile t-mint w5 r2 reveal">
+          <h3>1 分で整理</h3>
+          <p>重複しているタブと保存済みのタブを閉じ、残りはスリープさせてメモリを解放します。</p>
+          <a class="go" href="../tutorials/clean-up-40-tabs-in-a-minute.html">使い方を見る（2:17）</a>
+          <div class="shot"><div class="win"><img src="../img/crop-tidy.webp" srcset="../img/crop-tidy-640.webp 640w, ../img/crop-tidy.webp 1184w" sizes="(max-width:680px) 90vw, 480px" alt="39 個のタブを整理：重複 1 個を閉じる、保存済みの 3 個を閉じる、使っていないタブをスリープ、または 1 つずつ確認" width="1184" height="832" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-sky w7 r2 reveal">
+          <h3><kbd>⌘K</kbd> で何でも検索</h3>
+          <p>開いているタブ、保存したリンク、コレクション、履歴をまとめて検索できます。</p>
+          <a class="go" href="../tutorials/find-any-tab-even-closed-ones.html">使い方を見る（1:24）</a>
+          <div class="shot"><div class="win"><video class="clip" muted loop playsinline preload="none" poster="../media/find-poster.webp" width="960" height="540" aria-label="⌘K で「invoice」と入力すると、保存したリンク、開いているタブ、昨日閉じたタブが見つかる"><source src="../media/find.mp4" type="video/mp4"></video></div></div>
+        </article>
+        <article class="tile t-amber w7 reveal">
+          <h3>履歴と元に戻す</h3>
+          <p>好きな日のタブも、ウィンドウひとつだけでも開き直せます。閉じたウィンドウは 14 日間残り、⌘Z で元に戻せます。</p>
+          <a class="go" href="../tutorials/bring-back-a-window-you-closed-by-mistake.html">使い方を見る（1:39）</a>
+          <div class="shot"><div class="win"><img src="../img/crop-history.webp" srcset="../img/crop-history-640.webp 640w, ../img/crop-history.webp 2008w" sizes="(max-width:680px) 90vw, 680px" alt="日付ごとの履歴：今日の午後 3:30 に保存した Website redesign ウィンドウ、38 個のタブと「もう一度開く」" width="2008" height="1088" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-pink w5 reveal">
+          <h3>自分好みにカスタマイズ</h3>
+          <p>29 のテーマ（6 つは無料）、126 個のアイコン、13 の言語。日本語にも対応しています。</p>
+          <a class="go" href="../tutorials/change-tabbys-colors.html">使い方を見る（1:13）</a>
+          <div class="shot"><div class="win"><img src="../img/crop-zen.webp" srcset="../img/crop-zen-640.webp 640w, ../img/crop-zen.webp 1880w" sizes="(max-width:680px) 90vw, 480px" alt="無料の Zen Garden テーマの Tabby：あたたかい紙の色、「今日」カード、スペースのサイドバー" width="1880" height="1120" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-peach w6 plain reveal">
+          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h5"/><path d="M8 13h8"/></svg></span>
+          <h3>ホームの「今日」</h3>
+          <p>開いているタブの数、整理するとよいもの、そしてボタンひとつ。</p>
+        </article>
+        <article class="tile t-teal w6 plain reveal">
+          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span>
+          <h3>Toby や OneTab から乗り換え？</h3>
+          <p>エクスポートしたファイルやブラウザのブックマークを、数秒でインポートできます。<a href="../toby-alternative.html">Toby</a> や <a href="../onetab-alternative.html">OneTab</a> との比較（英語）もどうぞ。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="video" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="video-title">1 分でわかる Tabby</h2>
+        <p class="sub">ホーム、整理、テーマをさっと紹介します（バージョン 1.2、英語）。ほかの動画は <a href="https://www.youtube.com/@tabby.extension">YouTube</a> でご覧いただけます。</p>
+      </div>
+      <div class="player reveal" id="video-player"><button type="button" data-id="rFEa6yeJnX8" data-title="Tabby のクイックツアー（動画）" aria-label="動画を再生：Tabby のクイックツアー（1 分未満、YouTube で再生）"><img src="../img/video-1-2.webp" srcset="../img/video-1-2-640.webp 640w, ../img/video-1-2.webp 1280w" sizes="(max-width:1100px) 92vw, 1040px" alt="" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
+    </div>
+  </section>
+
+  <section class="sec band warm" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="reviews-title">ユーザーの声</h2>
+        <p class="sub"><span class="stars" aria-hidden="true">★★★★★</span> <a href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc/reviews">Chrome ウェブストア</a>で 3 件の評価、平均 5.0（レビューは英語の原文のまま掲載）</p>
+      </div>
+      <div lang="en">
+        <blockquote class="quote-big reveal"><p>“With Chrome tab groups I had to keep every tab open, and it made my laptop slow. Close them and I’d have to group them all again, and they crowd the top bar. Tabby keeps them out of the way and shows up every time I open a new tab, so it’s one click. The vertical layout is easier on my eyes too.”</p><cite>Tiny</cite></blockquote>
+        <div class="quotes">
+          <blockquote class="quote reveal"><p>“My tabs finally have a home 🏡 Calm, fast, private, and so easy to use. Tabby is a tiny joy in my day.”</p><cite>T Nhan Tran · Chrome Web Store</cite></blockquote>
+          <blockquote class="quote reveal"><p>“It’s easy for everyone to sort and close tabs at the end of the day 🎉”</p><cite>@th-phnn</cite></blockquote>
+          <blockquote class="quote reveal"><p>“Good and lightweight extension.”</p><cite>Trung Bùi · Chrome Web Store</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="popup-title">
+    <div class="wrap split">
+      <div class="art reveal"><img src="../img/crop-popup.webp" srcset="../img/crop-popup-640.webp 640w, ../img/crop-popup.webp 720w" sizes="(max-width:820px) 80vw, 360px" alt="ツールバーのポップアップで、いま見ているタブをコレクションに保存" width="720" height="790" loading="lazy"></div>
+      <div class="reveal">
+        <h2 class="title" id="popup-title">見ているタブを保存</h2>
+        <p class="sub"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> を押すか、ツールバーのアイコンをクリック。コレクションを選んで Enter を押すだけです。前回の保存先も覚えています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band lav" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="pricing-title">料金</h2>
+        <p class="sub">毎日使う機能はすべて無料。Pro はたくさんのプロジェクトを同時に進める方に。</p>
+      </div>
+      <div class="plans">
+      <div class="plan reveal">
+        <h3>無料</h3>
+        <p class="price">$0 <small>ずっと無料</small></p>
+        <ul>
+          <li>保存できるタブ、コレクション、スペースは無制限</li>
+          <li>ホームの「今日」、すべて保存して閉じる、日付ごとの履歴、⌘Z で元に戻す</li>
+          <li>整理：重複と保存済みのタブを閉じる、使っていないタブをスリープ、または 1 つずつ確認</li>
+          <li>Magic Group：ひとつの作業のタブをひとつのタブグループに（Chrome）</li>
+          <li>閉じたウィンドウとタブを元に戻す（14 日間）、ゴミ箱（30 日間）</li>
+          <li>タブをスリープさせて、解放されたメモリを確認</li>
+          <li>⌘K 検索、お気に入り、重複タブの削除</li>
+          <li>6 つのテーマ：Graphite、Catppuccin、Dracula、Zen Garden、Sakura、Capy Chill</li>
+          <li>13 の言語（日本語を含む）</li>
+          <li>Toby、OneTab、ブックマークからインポート</li>
+          <li>アカウント不要。すべてこのデバイスに保存</li>
+        </ul>
+        <div class="cta"><a class="btn" href="#install">Tabby を無料でインストール</a></div>
+      </div>
+      <div class="plan pro reveal">
+        <span class="badge">14 日間の無料体験</span>
+        <h3>Pro</h3>
+        <p class="price">$4 <small>／月</small></p>
+        <p class="alt">または $29／年</p>
+        <ul>
+          <li class="key">スマートグループ化：サイトの種類（メール、チャット、動画など）ごとにまとめ、同じアプリのタブは専用のグループに（Chrome）</li>
+          <li>無料プランのすべての機能</li>
+          <li>さらに 23 のテーマ（Tokyo Night、Rosé Pine、Gruvbox、Neon Alley、Arcade など）</li>
+          <li>整理からコレクションに直接保存（1–9）</li>
+          <li>無制限のスペースでウィンドウを切り替え（無料プランは 5 つまで）</li>
+          <li>14 日間の無料体験、カード登録は不要</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="#install">無料体験を始める</a>
+          <p class="buy">Tabby をインストールすると、無料体験が自動で始まります。今すぐ購入する場合：<a href="../checkout.html?plan=monthly">$4／月</a> · <a href="../checkout.html?plan=yearly">$29／年</a></p>
+        </div>
+      </div>
+      <div class="plan reveal">
+        <h3>創設メンバー</h3>
+        <p class="price">$49 <small>一括払い</small></p>
+        <ul>
+          <li>Pro を永久に。今後追加される Pro 機能も含みます</li>
+          <li>リリース記念：先着 100 名限定</li>
+          <li id="founding-left" hidden></li>
+        </ul>
+        <div class="cta"><a class="btn primary" id="founding-buy" href="../checkout.html?plan=founding">創設メンバーになる</a></div>
+      </div>
+    </div>
+    <p class="note">こちらで購入された場合は、お支払い後にライセンスキーが届きます。Tabby で 設定 → プラン →「ライセンスキーを入力」を開いてください。価格は米ドル表示で、チェックアウト時に売上税または付加価値税が加算される場合があります。お支払いは販売代理店の Creem（creem.io、Merchant of Record）が処理します。30 日間の返金保証付き。詳しくは<a href="../refund.html">返金ポリシー</a>（英語）をご覧ください。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="title" id="faq-title">よくある質問</h2></div>
+      <div class="faq">
+        <div><h3>Tabby とは？</h3><p>Tabby は、Chrome、Edge、Brave、Arc、Firefox で使える無料のタブ管理拡張機能です。新しいタブのページを、開いているタブと保存したリンクがそろう場所に変えるので、タブを閉じても失いません。</p></div>
+        <div><h3>Tabby は無料ですか？</h3><p>はい。保存できるタブ・コレクション・スペースは無制限で、すべて保存して閉じる、履歴、元に戻す、整理、Magic Group、閉じたウィンドウの復元、スリープ、インポートはすべて無料、アカウントも不要です。<a href="#pricing">Tabby Pro</a>（月額 $4 または年額 $29、カード登録なしで 14 日間の無料体験あり）では、さらに 23 のテーマ（全 29）、サイトの種類ごとにまとめて同じアプリのタブを専用のグループにするスマートグループ化（Chrome）、整理からコレクションへの直接保存、無制限のスペースでのウィンドウ切り替え（無料プランは 5 つまで）が使えます。</p></div>
+        <div><h3>アカウントは必要ですか？タブはどこに保存されますか？</h3><p>アカウントは不要です。保存したものはすべて、お使いのデバイスのブラウザ内（IndexedDB と拡張機能のストレージ）にだけ保存されます。Tabby がタブやリンク、閲覧内容をどこかに送ることはありません。詳しくは<a href="../privacy.html">プライバシーポリシー</a>（英語）をご覧ください。</p></div>
+        <div><h3>Toby や OneTab から乗り換えるには？</h3><p>Toby（.json）または OneTab（.txt）からデータをエクスポートし、Tabby のようこそ画面か 設定 → データ でそのファイルをインポートします。ブラウザのブックマーク（.html）も使えます。比較（英語）：<a href="../toby-alternative.html">Tabby と Toby</a>、<a href="../onetab-alternative.html">Tabby と OneTab</a></p></div>
+        <div><h3>間違えて閉じたウィンドウを元に戻せますか？</h3><p>はい。Tabby は閉じたウィンドウとタブを、ブラウザがクラッシュしたあとでも 14 日間保管します。履歴を開いて「復元」をクリックすれば、ウィンドウ全体が戻ります。「すべて保存して閉じる」の記録も日付ごとに履歴に残り、⌘Z（Ctrl+Z）で直前の操作を元に戻せます。</p></div>
+        <div><h3>Tabby でメモリを節約できますか？</h3><p>はい。スリープを使うと、使っていないタブをワンクリックでスリープさせ、どれだけメモリが戻ったかを表示します（Chrome）。チャットアプリなど、選んだサイトはスリープさせずにおけます。</p></div>
+        <div><h3>保存したタブをバックアップできますか？</h3><p>はい。いつでもバックアップをエクスポートできるほか、設定で毎日または毎週の自動バックアップをオンにできます。バックアップは Tabby のファイル、またはどのブラウザにもインポートできるブックマークファイルです。</p></div>
+        <div><h3>Firefox で使える Toby や OneTab の代わりはありますか？</h3><p>はい。Tabby は Chrome だけでなく Firefox 140 以降（<a href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox アドオン</a>から）でも同じ無料機能で動き、Toby（.json）や OneTab（.txt）のエクスポートもインポートできます。</p></div>
+        <div><h3>Tabby 1.4 の新機能は？</h3><p>1.4.2 では、Pro のスマートグループ化が、Analytics や Drive など同じアプリのタブが 2 つ以上あると専用のタブグループにまとめるようになり、見分けられるサイトも増えました。1.4 では、ホームの「今日」に開いているタブの数と整理するとよいものが、ボタンひとつと一緒に表示されます。すべて保存して閉じるは、各ウィンドウを自分のスペース、同じサイトがあるスペース、または「未整理」に保存します。履歴には「すべて保存」が日付ごとに残り、⌘Z で直前の操作を元に戻せます。整理はページで開いて保存済みのタブを閉じ、コレクションにはぴったりのアイコンが付きます。</p></div>
+        <div><h3>どのブラウザで使えますか？</h3><p>Chrome、Edge、Brave、Arc（Chrome ウェブストアから）と、Firefox 140 以降（Firefox アドオンから）で使えます。Safari にはまだ対応していません。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band cta" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="final reveal">
+        <h2 class="title" id="install-title">Tabby をインストール</h2>
+        <p>無料でインストールできます。Chrome、Edge、Brave、Arc、Firefox 140 以降に対応。</p>
+        <div class="ctas" style="justify-content:center">
+          <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome ウェブストア</a>
+          <a class="btn" href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox アドオン</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid foot-local">
+      <div>
+        <a class="brand" href="./"><img src="../img/icon.svg" alt="" width="28" height="28">Tabby</a>
+        <nav class="langs" aria-label="言語"><a href="../" hreflang="en" lang="en">English</a> · <a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文</a> · <strong>日本語</strong> · <a href="../ko/" hreflang="ko" lang="ko">한국어</a></nav>
+      </div>
+      <p class="foot-links">Tabby は Nguyen Huu Tai が作っています · お問い合わせ：<a href="mailto:tainh.work@gmail.com">tainh.work@gmail.com</a> · 英語のページ：<a href="../toby-alternative.html">Toby の代わりに</a> · <a href="../onetab-alternative.html">OneTab の代わりに</a> · <a href="../save-all-tabs-chrome.html">Chrome ですべてのタブを保存</a> · <a href="../auto-group-tabs-chrome.html">タブを自動でグループ化</a> · <a href="../tutorials/">チュートリアル</a> · <a href="../terms.html">利用規約</a> · <a href="../refund.html">返金</a> · <a href="../privacy.html">プライバシー</a> · このサイトにアクセス解析はありません。動画は再生ボタンを押したときだけ YouTube（プライバシー強化モード）から読み込まれます。</p>
+    </div>
+    <div class="foot-small"><p>スクリーンショットに写っている製品名とアイコンは各所有者に帰属し、タブの例として表示しています。</p></div>
+  </div>
+</footer>
+<script src="../pay-config.js"></script>
+<script>
+// Founding-member spots left (first 100 buyers), from the license server.
+fetch(`${TABBY_PAY.licenseApi}/founding`)
+  .then((r) => r.json())
+  .then((d) => {
+    const el = document.getElementById('founding-left');
+    if (d.open === false) return; // paid plans not open yet: test purchases don't count
+    el.textContent = d.left > 0 ? `残り ${d.left}／${d.limit} 名` : '完売しました';
+    el.hidden = false;
+    if (d.left <= 0) document.getElementById('founding-buy').closest('.cta').hidden = true;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

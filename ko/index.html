@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabby: 무료 탭 관리 확장 프로그램 | 크롬·Firefox 탭 저장</title>
+<meta name="description" content="크롬·Firefox용 무료 탭 관리 확장 프로그램. 클릭 한 번으로 모든 탭을 저장하고 닫고, 기록에서 날짜별로 다시 열어요. 탭 40개도 1분 만에 정리하고, 탭 자동 그룹화까지. 계정이 필요 없어요.">
+<link rel="canonical" href="https://tabby.taewoo.me/ko/">
+<link rel="alternate" hreflang="en" href="https://tabby.taewoo.me/">
+<link rel="alternate" hreflang="vi" href="https://tabby.taewoo.me/vi/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://tabby.taewoo.me/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://tabby.taewoo.me/ja/">
+<link rel="alternate" hreflang="ko" href="https://tabby.taewoo.me/ko/">
+<link rel="alternate" hreflang="x-default" href="https://tabby.taewoo.me/">
+<meta name="theme-color" content="#4F46E5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tabby Tab Manager">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:url" content="https://tabby.taewoo.me/ko/">
+<meta property="og:title" content="Tabby: 무료 탭 관리 확장 프로그램 | 크롬·Firefox 탭 저장">
+<meta property="og:description" content="모든 탭을 닫아도 잃는 건 없어요. 모두 저장하고 닫기가 창마다 알맞은 곳에 넣어 주고, 기록은 하루하루를 남기고, 실행취소하면 무엇이든 되돌아와요. 계정이 필요 없고, 데이터는 내 기기에만 있어요.">
+<meta property="og:image" content="https://tabby.taewoo.me/img/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모든 탭을 닫아도 잃는 건 없어요. Tabby 홈의 오늘 카드: 탭 39개가 열려 있고, 정리하기와 모두 저장하고 닫기 버튼이 있어요. Chrome과 Firefox에서 무료, 계정 필요 없음.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tabby: 무료 탭 관리 확장 프로그램 | 크롬·Firefox 탭 저장">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/icon.png" sizes="128x128">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" as="image" imagesrcset="../img/shot-today-640.webp 640w, ../img/shot-today.webp 1280w, ../img/shot-today-1920.webp 1920w" imagesizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tabby.taewoo.me/#website",
+      "url": "https://tabby.taewoo.me/",
+      "name": "Tabby Tab Manager",
+      "alternateName": "Tabby",
+      "publisher": { "@id": "https://tabby.taewoo.me/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tabby.taewoo.me/ko/#webpage",
+      "url": "https://tabby.taewoo.me/ko/",
+      "name": "Tabby: 무료 탭 관리 확장 프로그램 | 크롬·Firefox 탭 저장",
+      "description": "크롬·Firefox용 무료 탭 관리 확장 프로그램. 클릭 한 번으로 모든 탭을 저장하고 닫고, 기록에서 날짜별로 다시 열어요. 탭 40개도 1분 만에 정리하고, 탭 자동 그룹화까지. 계정이 필요 없어요.",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://tabby.taewoo.me/#website" },
+      "about": { "@id": "https://tabby.taewoo.me/#app" },
+      "primaryImageOfPage": "https://tabby.taewoo.me/img/hero-1-today.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tabby.taewoo.me/#app",
+      "name": "Tabby Tab Manager",
+      "alternateName": ["Tabby", "Tabby – 탭 관리자: 탭 저장 & 메모리 절약"],
+      "description": "Chrome과 Firefox에서 쓰는 무료 탭 관리 도구로, 개인 정보를 지켜요. 클릭 한 번으로 모든 탭을 저장하고 닫으면 창마다 알맞은 곳에 들어가요. 기록에서 날짜별로 어떤 세션이든 다시 열고, 열린 탭을 1분 만에 정리하고, 어떤 작업이든 실행취소할 수 있어요. 닫은 창은 14일 동안 복원할 수 있고, 탭을 절전해 메모리를 확보해요. 계정이 필요 없고, 데이터는 내 기기에만 있어요.",
+      "inLanguage": "ko",
+      "url": "https://tabby.taewoo.me/ko/",
+      "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "Tab manager",
+      "operatingSystem": "Chrome, Edge, Brave, Arc, Firefox 140+",
+      "softwareVersion": "1.4.2",
+      "image": "https://tabby.taewoo.me/img/og-1200x630.png",
+      "screenshot": "https://tabby.taewoo.me/img/hero-1-today.png",
+      "downloadUrl": "https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc",
+      "installUrl": [
+        "https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc",
+        "https://addons.mozilla.org/firefox/addon/tabby-tab-manager/"
+      ],
+      "author": { "@id": "https://taewoo.me/#person" },
+      "publisher": { "@id": "https://tabby.taewoo.me/#org" },
+      "offers": [
+        { "@type": "Offer", "name": "무료", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Pro 월간", "price": "4", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "4", "priceCurrency": "USD", "billingDuration": "P1M" } },
+        { "@type": "Offer", "name": "Pro 연간", "price": "29", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "29", "priceCurrency": "USD", "billingDuration": "P1Y" } },
+        { "@type": "Offer", "name": "창립 멤버(평생)", "price": "49", "priceCurrency": "USD" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tabby.taewoo.me/ko/#faq",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://tabby.taewoo.me/ko/#webpage" },
+      "mainEntity": [
+        { "@type": "Question", "name": "Tabby는 어떤 앱인가요?", "acceptedAnswer": { "@type": "Answer", "text": "Tabby는 Chrome, Edge, Brave, Arc, Firefox에서 쓰는 무료 탭 관리 확장 프로그램이에요. 새 탭 페이지를 열린 탭과 저장한 링크가 함께 있는 곳으로 바꿔 줘서, 탭을 닫아도 잃어버리지 않아요." } },
+        { "@type": "Question", "name": "Tabby는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 저장한 탭·컬렉션·스페이스 무제한, 모두 저장하고 닫기, 기록, 실행취소, 정리하기, Magic Group, 닫은 창 복원, 절전, 가져오기가 모두 무료이고 계정도 필요 없어요. Tabby Pro(월 $4 또는 연 $29, 카드 없이 14일 무료 체험)는 테마 23가지 추가(총 29가지), 사이트 종류별로 묶고 같은 앱의 탭을 따로 그룹으로 만드는 스마트 그룹화(Chrome), 정리하면서 바로 컬렉션에 저장, 무제한 스페이스 간 창 전환(무료: 5개)을 더해 줘요." } },
+        { "@type": "Question", "name": "계정이 필요한가요? 탭은 어디에 저장되나요?", "acceptedAnswer": { "@type": "Answer", "text": "계정은 필요 없어요. 저장한 모든 것은 내 기기의 브라우저 안(IndexedDB와 확장 프로그램 저장소)에만 저장돼요. Tabby는 탭, 링크, 방문 기록을 어디로도 보내지 않고, 사이트와 확장 프로그램 모두 방문 분석 도구를 쓰지 않아요." } },
+        { "@type": "Question", "name": "Toby나 OneTab에서 어떻게 옮겨 오나요?", "acceptedAnswer": { "@type": "Answer", "text": "Toby(.json)나 OneTab(.txt)에서 데이터를 내보낸 다음, Tabby의 시작 화면이나 설정 → 내 데이터에서 그 파일을 가져오세요. 브라우저 북마크(.html)도 돼요. 컬렉션과 링크가 몇 초 만에 옮겨져요." } },
+        { "@type": "Question", "name": "실수로 닫은 창을 되돌릴 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Tabby는 닫은 창과 닫은 탭을 브라우저가 다운된 뒤에도 14일 동안 보관해요. 기록을 열고 복원을 클릭하면 창 전체가 돌아와요. 모두 저장하고 닫기를 할 때마다 기록에 날짜별로 남고, ⌘Z(Ctrl+Z)로 최근 작업을 실행취소할 수 있어요." } },
+        { "@type": "Question", "name": "Tabby로 메모리를 아낄 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 절전을 쓰면 쓰지 않는 탭을 클릭 한 번으로 잠재우고, 메모리가 얼마나 돌아왔는지 보여 줘요(Chrome). 채팅 앱처럼 직접 고른 사이트는 깨어 있게 둘 수 있어요." } },
+        { "@type": "Question", "name": "저장한 탭을 백업할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 언제든 백업을 내보내거나, 설정에서 매일 또는 매주 자동 백업을 켤 수 있어요. 백업은 Tabby 파일이나, 어떤 브라우저에서든 가져올 수 있는 북마크 파일이에요." } },
+        { "@type": "Question", "name": "Firefox에서 쓸 수 있는 Toby나 OneTab 대안이 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Tabby는 Chrome뿐 아니라 Firefox 140 이상(Firefox 부가 기능에서 설치)에서도 같은 무료 기능으로 작동하고, Toby(.json)나 OneTab(.txt) 내보내기 파일도 가져올 수 있어요." } },
+        { "@type": "Question", "name": "Tabby 1.4에서 무엇이 새로워졌나요?", "acceptedAnswer": { "@type": "Answer", "text": "1.4.2에서는 Pro의 스마트 그룹화가 Analytics나 Drive처럼 같은 앱의 탭이 두 개 이상이면 따로 탭 그룹으로 묶고, 알아보는 사이트도 늘었어요. 1.4에서는 홈의 오늘이 열린 탭 수와 정리할 만한 탭을 버튼 하나와 함께 보여 줘요. 모두 저장하고 닫기는 각 창을 자기 스페이스, 같은 사이트가 있는 스페이스, 또는 미분류에 저장해요. 기록에는 ‘모두 저장’이 날짜별로 남고, ⌘Z로 최근 작업을 실행취소할 수 있어요. 정리하기는 페이지로 열려 이미 저장한 탭을 닫아 주고, 컬렉션에는 어울리는 아이콘이 붙어요." } },
+        { "@type": "Question", "name": "어떤 브라우저에서 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "Chrome, Edge, Brave, Arc(Chrome 웹 스토어에서 설치)와 Firefox 140 이상(Firefox 부가 기능에서 설치)에서 쓸 수 있어요. Safari는 아직 지원하지 않아요." } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js" defer></script>
+<script src="../home.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../img/icon.svg" alt="" width="28" height="28">Tabby</a>
+    <nav class="nav" aria-label="사이트"><a href="#features">기능</a><a href="../tutorials/">튜토리얼</a><a href="#pricing">가격</a><a href="#faq">자주 묻는 질문</a><a href="#install">설치</a></nav>
+    <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome에 추가</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <a class="new-pill" href="#vertical-tabs"><b>새 기능</b>Chrome 세로 탭 지원</a>
+      <h1 id="hero-title"><span class="eyebrow">Tabby, Chrome·Firefox용 무료 탭 관리 확장 프로그램<span class="sr-only">:</span></span> <span class="display"><span class="w" style="--i:0">모든 탭을 닫아도</span> <span class="shimmer w" style="--i:1">잃는 건 없어요.</span></span></h1>
+      <p class="lede">새 탭을 열면 지금 열린 탭과, 한 번에 정리하는 버튼이 보여요. 창마다 알맞은 곳에 저장되고, 하루하루가 기록에 남고, 실행취소하면 무엇이든 되돌아와요.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome에 추가</a>
+        <a class="btn" href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox에 추가</a>
+      </div>
+      <p class="fine"><span>무료</span><span>계정 필요 없음</span><span>내 기기에만 저장</span></p>
+    </div>
+    <section class="showcase" aria-label="Tabby 스크린샷">
+      <div class="seg" role="tablist" aria-label="스크린샷">
+        <button type="button" role="tab" id="hero-tab-1" aria-controls="hero-slide-1" aria-selected="true" tabindex="0">오늘</button>
+        <button type="button" role="tab" id="hero-tab-2" aria-controls="hero-slide-2" aria-selected="false" tabindex="-1">모두 저장</button>
+        <button type="button" role="tab" id="hero-tab-3" aria-controls="hero-slide-3" aria-selected="false" tabindex="-1">기록</button>
+        <button type="button" role="tab" id="hero-tab-4" aria-controls="hero-slide-4" aria-selected="false" tabindex="-1">테마</button>
+      </div>
+      <div class="stage">
+        <div class="track" id="hero-track">
+          <div class="slide" role="tabpanel" id="hero-slide-1" aria-labelledby="hero-tab-1" data-caption="탭 39개가 열려 있어요. 오늘이 정리하기로 무엇을 할지 알려 주고, 버튼은 하나예요"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">새 탭</span></div><img src="../img/shot-today.webp" srcset="../img/shot-today-640.webp 640w, ../img/shot-today.webp 1280w, ../img/shot-today-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="Tabby 홈의 오늘: 창 1개에 탭 39개가 열려 있고 “정리하기로 탭 4개를 닫아요”라고 표시돼요. 정리하기와 모두 저장하고 닫기 버튼, 그 아래 컬렉션과 열린 탭 열" width="1280" height="800" fetchpriority="high"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-2" aria-labelledby="hero-tab-2" data-caption="모두 저장하고 닫기: 모든 탭이 알맞은 곳에 저장되고, 실행취소도 돼요"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">새 탭</span></div><img src="../img/shot-saved.webp" srcset="../img/shot-saved-640.webp 640w, ../img/shot-saved.webp 1280w, ../img/shot-saved-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="모두 저장하고 닫기 후: 열린 탭 0개, “탭 39개를 닫았어요 · Website redesign에 저장”이라는 메시지와 실행취소" width="1280" height="800" loading="lazy"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-3" aria-labelledby="hero-tab-3" data-caption="기록에 ‘모두 저장’이 날짜별로 남아요. 다시 열기를 누르면 돌아와요"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">새 탭</span></div><img src="../img/shot-history.webp" srcset="../img/shot-history-640.webp 640w, ../img/shot-history.webp 1280w, ../img/shot-history-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="날짜별 기록: 오늘 Website redesign 창을 모두 저장한 기록, 탭 38개 목록과 다시 열기" width="1280" height="800" loading="lazy"></div></div>
+          <div class="slide" role="tabpanel" id="hero-slide-4" aria-labelledby="hero-tab-4" data-caption="테마 29가지, 그중 6가지는 무료(사진은 Zen Garden)"><div class="frame"><div class="bar" aria-hidden="true"><span class="lights"><i></i><i></i><i></i></span><span class="url">새 탭</span></div><img src="../img/shot-zen.webp" srcset="../img/shot-zen-640.webp 640w, ../img/shot-zen.webp 1280w, ../img/shot-zen-1920.webp 1920w" sizes="(max-width:600px) 88vw, (max-width:1240px) 92vw, 1120px" alt="Zen Garden 테마의 Tabby 홈: 따뜻한 종이 느낌에 오늘 카드, 나중에서, 카드로 보이는 컬렉션" width="1280" height="800" loading="lazy"></div></div>
+        </div>
+      </div>
+      <p class="caption" id="hero-caption" aria-live="polite">탭 39개가 열려 있어요. 오늘이 정리하기로 무엇을 할지 알려 주고, 버튼은 하나예요</p>
+    </section>
+  </section>
+
+  <div class="proof">
+    <span><span class="stars" aria-hidden="true">★★★★★</span><a href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc/reviews">Chrome 웹 스토어</a> 평점 <b>5.0</b></span>
+    <span>Chrome, Edge, Brave, Arc, Firefox 지원</span>
+    <span>계정 없음, 방문 분석 없음</span>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-view"><div class="mq-track"><span class="mq-chip" style="--c:#3B82F6;--w:38px"><i>H</i><b></b></span><span class="mq-chip" style="--c:#EF4444;--w:55px"><i>M</i><b></b></span><span class="mq-chip" style="--c:#10B981;--w:72px"><i>T</i><b></b></span><span class="mq-chip" style="--c:#F59E0B;--w:43px"><i>D</i><b></b></span><span class="mq-chip" style="--c:#7C3AED;--w:60px"><i>C</i><b></b></span><span class="mq-chip" style="--c:#0EA5E9;--w:77px"><i>F</i><b></b></span><span class="mq-chip" style="--c:#EC4899;--w:48px"><i>P</i><b></b></span><span class="mq-chip" style="--c:#64748B;--w:65px"><i>R</i><b></b></span><span class="mq-chip" style="--c:#22C55E;--w:82px"><i>S</i><b></b></span><span class="mq-chip" style="--c:#F97316;--w:53px"><i>B</i><b></b></span><span class="mq-chip" style="--c:#3B82F6;--w:38px"><i>H</i><b></b></span><span class="mq-chip" style="--c:#EF4444;--w:55px"><i>M</i><b></b></span><span class="mq-chip" style="--c:#10B981;--w:72px"><i>T</i><b></b></span><span class="mq-chip" style="--c:#F59E0B;--w:43px"><i>D</i><b></b></span><span class="mq-chip" style="--c:#7C3AED;--w:60px"><i>C</i><b></b></span><span class="mq-chip" style="--c:#0EA5E9;--w:77px"><i>F</i><b></b></span><span class="mq-chip" style="--c:#EC4899;--w:48px"><i>P</i><b></b></span><span class="mq-chip" style="--c:#64748B;--w:65px"><i>R</i><b></b></span><span class="mq-chip" style="--c:#22C55E;--w:82px"><i>S</i><b></b></span><span class="mq-chip" style="--c:#F97316;--w:53px"><i>B</i><b></b></span></div></div>
+    <span class="mq-pill"><img src="/img/icon.svg" alt="" width="18" height="18">Tabby</span>
+  </div>
+
+  <section class="sec band vt" id="vertical-tabs" aria-labelledby="vt-title">
+    <div class="wrap vt-grid">
+      <div class="vt-copy reveal">
+        <span class="kicker">Chrome 세로 탭 지원</span>
+        <h2 class="title" id="vt-title">세로 탭, 알아서 정리돼요.</h2>
+        <p class="sub">Chrome에서는 탭을 왼쪽에 세로 한 줄로 볼 수 있어요. Tabby는 그 뒤에서 일하며 열린 탭을 이름 붙은 Chrome 탭 그룹으로 묶어 줘요.</p>
+        <ul class="vt-points"><li><b>Magic Group <span class="tag">무료</span></b>한 작업의 탭을 “Tokyo”처럼 이름 붙은 탭 그룹 하나로 묶어요.</li><li><b>스마트 그룹화 <span class="tag pro">Pro</span></b>사이트 종류(메일, 채팅, 동영상…)와 Drive 같은 앱별로 묶어요. 나머지는 맨 끝의 회색 “기타”에서 기다려요.</li><li><b>내 기기 안에서</b>그룹은 브라우저 안에서 정해지고, 실행취소하면 탭이 원래대로 돌아가요.</li></ul>
+        <p class="vt-link"><a class="go" href="../auto-group-tabs-chrome.html">탭을 자동으로 그룹화하는 방법</a> <span class="muted-l">(영어)</span></p>
+      </div>
+      <div class="vt-frame reveal">
+        <div class="vt-win" role="img" aria-label="세로로 놓인 열린 탭들이 이름 붙은 탭 그룹으로 접혀 들어가요: Tokyo, Mail, Chat, Drive, 그리고 맨 끝의 회색 “기타”.">
+          <div class="vt-bar"><span class="lights"><i></i><i></i><i></i></span></div>
+          <div class="vt-side">
+            <div class="vt-list">
+<div class="vt-grp" style="--yg:0;--gc:#8AB4F8;--i:0"><span>Tokyo</span><em>4</em></div>
+<div class="vt-tab" style="--yg:1;--ym:1;--gc:#8AB4F8;--i:1"><i style="--c:#3B82F6">H</i><span>Hotels in Shinjuku</span></div>
+<div class="vt-tab" style="--yg:2;--ym:5;--gc:#8AB4F8;--i:2"><i style="--c:#EF4444">A</i><span>Shibuya apartment</span></div>
+<div class="vt-tab" style="--yg:3;--ym:11;--gc:#8AB4F8;--i:3"><i style="--c:#10B981">T</i><span>Things to do in Tokyo</span></div>
+<div class="vt-tab" style="--yg:4;--ym:7;--gc:#8AB4F8;--i:4"><i style="--c:#0EA5E9">F</i><span>Flights to Tokyo</span></div>
+<div class="vt-grp" style="--yg:5;--gc:#F28B82;--i:5"><span>Mail</span><em>2</em></div>
+<div class="vt-tab" style="--yg:6;--ym:0;--gc:#F28B82;--i:6"><i style="--c:#EA4335">M</i><span>Inbox (24)</span></div>
+<div class="vt-tab" style="--yg:7;--ym:6;--gc:#F28B82;--i:7"><i style="--c:#EA4335">M</i><span>Re: Q1 plan draft</span></div>
+<div class="vt-grp" style="--yg:8;--gc:#81C995;--i:8"><span>Chat</span><em>2</em></div>
+<div class="vt-tab" style="--yg:9;--ym:2;--gc:#81C995;--i:9"><i style="--c:#7C3AED">C</i><span>#design-crit</span></div>
+<div class="vt-tab" style="--yg:10;--ym:9;--gc:#81C995;--i:10"><i style="--c:#22C55E">C</i><span>Team chat</span></div>
+<div class="vt-grp" style="--yg:11;--gc:#FDD663;--i:11"><span>Drive</span><em>2</em></div>
+<div class="vt-tab" style="--yg:12;--ym:4;--gc:#FDD663;--i:12"><i style="--c:#F59E0B">D</i><span>Q1 plan</span></div>
+<div class="vt-tab" style="--yg:13;--ym:10;--gc:#FDD663;--i:13"><i style="--c:#F59E0B">D</i><span>Launch deck</span></div>
+<div class="vt-grp fold" style="--yg:14;--gc:#BDC1C6;--i:14"><span>기타</span><em>3</em></div>
+<div class="vt-tab fold" style="--yg:14;--ym:3;--gc:#BDC1C6;--i:15"><i style="--c:#64748B">R</i><span>Desk lamp reviews</span></div>
+<div class="vt-tab fold" style="--yg:14;--ym:8;--gc:#BDC1C6;--i:16"><i style="--c:#A16207">P</i><span>Pour-over guide</span></div>
+<div class="vt-tab fold" style="--yg:14;--ym:12;--gc:#BDC1C6;--i:17"><i style="--c:#475569">W</i><span>History of print</span></div>
+            </div>
+            <div class="vt-undo"><span>실행취소</span></div>
+          </div>
+          <div class="vt-page"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band lav" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="features-title">Tabby로 할 수 있는 일</h2>
+        <p class="sub">기능마다 짧은 영상이 있어요: <a href="../tutorials/">Tabby 튜토리얼 전체 보기</a>(영어)</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-violet w12 wide reveal">
+          <div class="txt">
+            <h3>모두 저장하고 닫기</h3>
+            <p>각 창은 자기 스페이스, 같은 사이트가 있는 스페이스, 또는 미분류로 가요. 실행취소하면 그대로 돌아와요.</p>
+            <a class="go" href="../tutorials/close-tabs-without-losing-them.html">방법 보기(1:55)</a>
+          </div>
+          <div class="shot"><div class="win"><img src="../img/crop-saved.webp" srcset="../img/crop-saved-640.webp 640w, ../img/crop-saved.webp 1376w" sizes="(max-width:680px) 90vw, 700px" alt="모두 저장하고 닫기 후: 창이 “From windows” 컬렉션으로 저장되고, “탭 39개를 닫았어요 · Website redesign에 저장”과 실행취소가 보여요" width="1376" height="1536" loading="lazy" style="object-position:bottom left"></div></div>
+        </article>
+        <article class="tile t-mint w5 r2 reveal">
+          <h3>1분 만에 정리하기</h3>
+          <p>중복 탭과 이미 저장한 탭은 닫고, 나머지는 절전해서 메모리를 확보해요.</p>
+          <a class="go" href="../tutorials/clean-up-40-tabs-in-a-minute.html">방법 보기(2:17)</a>
+          <div class="shot"><div class="win"><img src="../img/crop-tidy.webp" srcset="../img/crop-tidy-640.webp 640w, ../img/crop-tidy.webp 1184w" sizes="(max-width:680px) 90vw, 480px" alt="탭 39개 정리하기: 중복 1개 닫기, 이미 저장한 탭 3개 닫기, 쓰지 않는 탭 절전, 또는 하나씩 살펴보기" width="1184" height="832" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-sky w7 r2 reveal">
+          <h3><kbd>⌘K</kbd>로 무엇이든 찾기</h3>
+          <p>열린 탭, 저장한 링크, 컬렉션, 기록을 한 번에 검색해요.</p>
+          <a class="go" href="../tutorials/find-any-tab-even-closed-ones.html">방법 보기(1:24)</a>
+          <div class="shot"><div class="win"><video class="clip" muted loop playsinline preload="none" poster="../media/find-poster.webp" width="960" height="540" aria-label="⌘K에 “invoice”를 입력하면 저장한 링크, 열린 탭, 어제 닫은 탭이 함께 찾아져요"><source src="../media/find.mp4" type="video/mp4"></video></div></div>
+        </article>
+        <article class="tile t-amber w7 reveal">
+          <h3>기록과 실행취소</h3>
+          <p>원하는 날의 탭도, 창 하나만도 다시 열 수 있어요. 닫은 창은 14일 동안 남고, ⌘Z로 실행취소해요.</p>
+          <a class="go" href="../tutorials/bring-back-a-window-you-closed-by-mistake.html">방법 보기(1:39)</a>
+          <div class="shot"><div class="win"><img src="../img/crop-history.webp" srcset="../img/crop-history-640.webp 640w, ../img/crop-history.webp 2008w" sizes="(max-width:680px) 90vw, 680px" alt="날짜별 기록: 오늘 오후 3:30에 저장한 Website redesign 창, 탭 38개와 다시 열기" width="2008" height="1088" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-pink w5 reveal">
+          <h3>나만의 스타일로</h3>
+          <p>테마 29가지(6가지는 무료), 아이콘 126개, 13개 언어. 한국어도 지원해요.</p>
+          <a class="go" href="../tutorials/change-tabbys-colors.html">방법 보기(1:13)</a>
+          <div class="shot"><div class="win"><img src="../img/crop-zen.webp" srcset="../img/crop-zen-640.webp 640w, ../img/crop-zen.webp 1880w" sizes="(max-width:680px) 90vw, 480px" alt="무료 Zen Garden 테마의 Tabby: 따뜻한 종이 색감, 오늘 카드, 스페이스 사이드바" width="1880" height="1120" loading="lazy"></div></div>
+        </article>
+        <article class="tile t-peach w6 plain reveal">
+          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h5"/><path d="M8 13h8"/></svg></span>
+          <h3>홈의 오늘</h3>
+          <p>지금 열린 탭 수, 정리할 만한 탭, 그리고 버튼 하나.</p>
+        </article>
+        <article class="tile t-teal w6 plain reveal">
+          <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span>
+          <h3>Toby나 OneTab에서 오시나요?</h3>
+          <p>내보낸 파일이나 브라우저 북마크를 몇 초 만에 가져와요. <a href="../toby-alternative.html">Toby</a>, <a href="../onetab-alternative.html">OneTab</a>과 비교해 보세요(영어).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="video" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="video-title">1분 안에 보는 Tabby</h2>
+        <p class="sub">홈, 정리하기, 테마를 빠르게 둘러봐요(1.2 버전, 영어). 더 많은 영상은 <a href="https://www.youtube.com/@tabby.extension">YouTube</a>에서 볼 수 있어요.</p>
+      </div>
+      <div class="player reveal" id="video-player"><button type="button" data-id="rFEa6yeJnX8" data-title="Tabby 빠르게 둘러보기(동영상)" aria-label="동영상 재생: Tabby 빠르게 둘러보기(1분 미만, YouTube에서 재생)"><img src="../img/video-1-2.webp" srcset="../img/video-1-2-640.webp 640w, ../img/video-1-2.webp 1280w" sizes="(max-width:1100px) 92vw, 1040px" alt="" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
+    </div>
+  </section>
+
+  <section class="sec band warm" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="reviews-title">사용자 후기</h2>
+        <p class="sub"><span class="stars" aria-hidden="true">★★★★★</span> <a href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc/reviews">Chrome 웹 스토어</a> 평점 3개, 평균 5.0(후기는 영어 원문 그대로 실었어요)</p>
+      </div>
+      <div lang="en">
+        <blockquote class="quote-big reveal"><p>“With Chrome tab groups I had to keep every tab open, and it made my laptop slow. Close them and I’d have to group them all again, and they crowd the top bar. Tabby keeps them out of the way and shows up every time I open a new tab, so it’s one click. The vertical layout is easier on my eyes too.”</p><cite>Tiny</cite></blockquote>
+        <div class="quotes">
+          <blockquote class="quote reveal"><p>“My tabs finally have a home 🏡 Calm, fast, private, and so easy to use. Tabby is a tiny joy in my day.”</p><cite>T Nhan Tran · Chrome Web Store</cite></blockquote>
+          <blockquote class="quote reveal"><p>“It’s easy for everyone to sort and close tabs at the end of the day 🎉”</p><cite>@th-phnn</cite></blockquote>
+          <blockquote class="quote reveal"><p>“Good and lightweight extension.”</p><cite>Trung Bùi · Chrome Web Store</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="popup-title">
+    <div class="wrap split">
+      <div class="art reveal"><img src="../img/crop-popup.webp" srcset="../img/crop-popup-640.webp 640w, ../img/crop-popup.webp 720w" sizes="(max-width:820px) 80vw, 360px" alt="툴바 팝업에서 지금 보고 있는 탭을 컬렉션에 저장" width="720" height="790" loading="lazy"></div>
+      <div class="reveal">
+        <h2 class="title" id="popup-title">보고 있는 탭 저장하기</h2>
+        <p class="sub"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>를 누르거나 툴바 아이콘을 클릭하고, 컬렉션을 고른 다음 Enter를 누르세요. 마지막으로 저장한 곳도 기억해요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band lav" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="title" id="pricing-title">가격</h2>
+        <p class="sub">매일 쓰는 기능은 모두 무료예요. Pro는 여러 프로젝트를 동시에 진행하는 분께 맞아요.</p>
+      </div>
+      <div class="plans">
+      <div class="plan reveal">
+        <h3>무료</h3>
+        <p class="price">$0 <small>계속 무료</small></p>
+        <ul>
+          <li>저장한 탭, 컬렉션, 스페이스 무제한</li>
+          <li>홈의 오늘, 모두 저장하고 닫기, 날짜별 기록, ⌘Z 실행취소</li>
+          <li>정리하기: 중복 탭과 저장한 탭 닫기, 쓰지 않는 탭 절전, 또는 하나씩 살펴보기</li>
+          <li>Magic Group: 한 작업의 탭을 탭 그룹 하나로(Chrome)</li>
+          <li>닫은 창과 탭 되돌리기(14일), 휴지통(30일)</li>
+          <li>탭을 절전하고 확보한 메모리 확인</li>
+          <li>⌘K 검색, 즐겨찾기, 중복 탭 정리</li>
+          <li>테마 6가지: Graphite, Catppuccin, Dracula, Zen Garden, Sakura, Capy Chill</li>
+          <li>13개 언어(한국어 포함)</li>
+          <li>Toby, OneTab, 북마크에서 가져오기</li>
+          <li>계정 필요 없음. 모든 것이 내 기기에 저장돼요</li>
+        </ul>
+        <div class="cta"><a class="btn" href="#install">Tabby 무료로 설치하기</a></div>
+      </div>
+      <div class="plan pro reveal">
+        <span class="badge">14일 무료 체험</span>
+        <h3>Pro</h3>
+        <p class="price">$4 <small>/ 월</small></p>
+        <p class="alt">또는 연 $29</p>
+        <ul>
+          <li class="key">스마트 그룹화: 사이트 종류(메일, 채팅, 동영상…)별로 묶고, 같은 앱의 탭은 따로 그룹으로(Chrome)</li>
+          <li>무료 요금제의 모든 기능</li>
+          <li>테마 23가지 추가: Tokyo Night, Rosé Pine, Gruvbox, Neon Alley, Arcade 등</li>
+          <li>정리하면서 바로 컬렉션에 저장(1–9)</li>
+          <li>무제한 스페이스 간 창 전환(무료: 5개)</li>
+          <li>14일 무료 체험, 카드 필요 없음</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="#install">무료 체험 시작하기</a>
+          <p class="buy">Tabby를 설치하면 체험이 자동으로 시작돼요. 바로 구매하려면: <a href="../checkout.html?plan=monthly">월 $4</a> · <a href="../checkout.html?plan=yearly">연 $29</a></p>
+        </div>
+      </div>
+      <div class="plan reveal">
+        <h3>창립 멤버</h3>
+        <p class="price">$49 <small>한 번 결제</small></p>
+        <ul>
+          <li>평생 Pro, 앞으로 나올 Pro 기능도 포함</li>
+          <li>출시 기념: 선착순 100명 한정</li>
+          <li id="founding-left" hidden></li>
+        </ul>
+        <div class="cta"><a class="btn primary" id="founding-buy" href="../checkout.html?plan=founding">창립 멤버 되기</a></div>
+      </div>
+    </div>
+    <p class="note">여기서 구매하셨나요? 결제 후 라이선스 키를 받아요. Tabby에서 설정 → 요금제 → ‘라이선스 키 입력’을 여세요. 가격은 미국 달러(USD) 기준이며, 결제할 때 판매세나 부가가치세가 더해질 수 있어요. 결제는 판매 대행사 Creem(creem.io, Merchant of Record)이 처리해요. 30일 환불 보장, 자세한 내용은 <a href="../refund.html">환불 정책</a>(영어)을 확인하세요.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="title" id="faq-title">자주 묻는 질문</h2></div>
+      <div class="faq">
+        <div><h3>Tabby는 어떤 앱인가요?</h3><p>Tabby는 Chrome, Edge, Brave, Arc, Firefox에서 쓰는 무료 탭 관리 확장 프로그램이에요. 새 탭 페이지를 열린 탭과 저장한 링크가 함께 있는 곳으로 바꿔 줘서, 탭을 닫아도 잃어버리지 않아요.</p></div>
+        <div><h3>Tabby는 무료인가요?</h3><p>네. 저장한 탭·컬렉션·스페이스 무제한, 모두 저장하고 닫기, 기록, 실행취소, 정리하기, Magic Group, 닫은 창 복원, 절전, 가져오기가 모두 무료이고 계정도 필요 없어요. <a href="#pricing">Tabby Pro</a>(월 $4 또는 연 $29, 카드 없이 14일 무료 체험)는 테마 23가지 추가(총 29가지), 사이트 종류별로 묶고 같은 앱의 탭을 따로 그룹으로 만드는 스마트 그룹화(Chrome), 정리하면서 바로 컬렉션에 저장, 무제한 스페이스 간 창 전환(무료: 5개)을 더해 줘요.</p></div>
+        <div><h3>계정이 필요한가요? 탭은 어디에 저장되나요?</h3><p>계정은 필요 없어요. 저장한 모든 것은 내 기기의 브라우저 안(IndexedDB와 확장 프로그램 저장소)에만 저장돼요. Tabby는 탭, 링크, 방문 기록을 어디로도 보내지 않아요. 자세한 내용은 <a href="../privacy.html">개인정보처리방침</a>(영어)을 확인하세요.</p></div>
+        <div><h3>Toby나 OneTab에서 어떻게 옮겨 오나요?</h3><p>Toby(.json)나 OneTab(.txt)에서 데이터를 내보낸 다음, Tabby의 시작 화면이나 설정 → 내 데이터에서 그 파일을 가져오세요. 브라우저 북마크(.html)도 돼요. 비교(영어): <a href="../toby-alternative.html">Tabby vs Toby</a>, <a href="../onetab-alternative.html">Tabby vs OneTab</a></p></div>
+        <div><h3>실수로 닫은 창을 되돌릴 수 있나요?</h3><p>네. Tabby는 닫은 창과 닫은 탭을 브라우저가 다운된 뒤에도 14일 동안 보관해요. 기록을 열고 복원을 클릭하면 창 전체가 돌아와요. 모두 저장하고 닫기를 할 때마다 기록에 날짜별로 남고, ⌘Z(Ctrl+Z)로 최근 작업을 실행취소할 수 있어요.</p></div>
+        <div><h3>Tabby로 메모리를 아낄 수 있나요?</h3><p>네. 절전을 쓰면 쓰지 않는 탭을 클릭 한 번으로 잠재우고, 메모리가 얼마나 돌아왔는지 보여 줘요(Chrome). 채팅 앱처럼 직접 고른 사이트는 깨어 있게 둘 수 있어요.</p></div>
+        <div><h3>저장한 탭을 백업할 수 있나요?</h3><p>네. 언제든 백업을 내보내거나, 설정에서 매일 또는 매주 자동 백업을 켤 수 있어요. 백업은 Tabby 파일이나, 어떤 브라우저에서든 가져올 수 있는 북마크 파일이에요.</p></div>
+        <div><h3>Firefox에서 쓸 수 있는 Toby나 OneTab 대안이 있나요?</h3><p>네. Tabby는 Chrome뿐 아니라 Firefox 140 이상(<a href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox 부가 기능</a>에서 설치)에서도 같은 무료 기능으로 작동하고, Toby(.json)나 OneTab(.txt) 내보내기 파일도 가져올 수 있어요.</p></div>
+        <div><h3>Tabby 1.4에서 무엇이 새로워졌나요?</h3><p>1.4.2에서는 Pro의 스마트 그룹화가 Analytics나 Drive처럼 같은 앱의 탭이 두 개 이상이면 따로 탭 그룹으로 묶고, 알아보는 사이트도 늘었어요. 1.4에서는 홈의 오늘이 열린 탭 수와 정리할 만한 탭을 버튼 하나와 함께 보여 줘요. 모두 저장하고 닫기는 각 창을 자기 스페이스, 같은 사이트가 있는 스페이스, 또는 미분류에 저장해요. 기록에는 ‘모두 저장’이 날짜별로 남고, ⌘Z로 최근 작업을 실행취소할 수 있어요. 정리하기는 페이지로 열려 이미 저장한 탭을 닫아 주고, 컬렉션에는 어울리는 아이콘이 붙어요.</p></div>
+        <div><h3>어떤 브라우저에서 쓸 수 있나요?</h3><p>Chrome, Edge, Brave, Arc(Chrome 웹 스토어에서 설치)와 Firefox 140 이상(Firefox 부가 기능에서 설치)에서 쓸 수 있어요. Safari는 아직 지원하지 않아요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band cta" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="final reveal">
+        <h2 class="title" id="install-title">Tabby 설치하기</h2>
+        <p>무료로 설치하세요. Chrome, Edge, Brave, Arc, Firefox 140 이상에서 작동해요.</p>
+        <div class="ctas" style="justify-content:center">
+          <a class="btn primary" href="https://chromewebstore.google.com/detail/tabby/olgjlfcacknhhlgcclkicjafbiaogjnc">Chrome 웹 스토어</a>
+          <a class="btn" href="https://addons.mozilla.org/firefox/addon/tabby-tab-manager/">Firefox 부가 기능</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid foot-local">
+      <div>
+        <a class="brand" href="./"><img src="../img/icon.svg" alt="" width="28" height="28">Tabby</a>
+        <nav class="langs" aria-label="언어"><a href="../" hreflang="en" lang="en">English</a> · <a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <strong>한국어</strong></nav>
+      </div>
+      <p class="foot-links">Tabby는 Nguyen Huu Tai가 만들어요 · 문의: <a href="mailto:tainh.work@gmail.com">tainh.work@gmail.com</a> · 영어 페이지: <a href="../toby-alternative.html">Toby 대안</a> · <a href="../onetab-alternative.html">OneTab 대안</a> · <a href="../save-all-tabs-chrome.html">Chrome에서 모든 탭 저장하기</a> · <a href="../auto-group-tabs-chrome.html">탭 자동 그룹화</a> · <a href="../tutorials/">튜토리얼</a> · <a href="../terms.html">이용약관</a> · <a href="../refund.html">환불</a> · <a href="../privacy.html">개인정보처리방침</a> · 이 사이트는 방문 분석 도구를 쓰지 않아요. 동영상은 재생을 누를 때만 YouTube(개인정보 보호 강화 모드)에서 불러와요.</p>
+    </div>
+    <div class="foot-small"><p>스크린샷 속 제품 이름과 아이콘은 각 소유자의 것이며, 예시 탭으로만 보여 드려요.</p></div>
+  </div>
+</footer>
+<script src="../pay-config.js"></script>
+<script>
+// Founding-member spots left (first 100 buyers), from the license server.
+fetch(`${TABBY_PAY.licenseApi}/founding`)
+  .then((r) => r.json())
+  .then((d) => {
+    const el = document.getElementById('founding-left');
+    if (d.open === false) return; // paid plans not open yet: test purchases don't count
+    el.textContent = d.left > 0 ? `${d.limit}명 중 ${d.left}명 남음` : '매진됐어요';
+    el.hidden = false;
+    if (d.left <= 0) document.getElementById('founding-buy').closest('.cta').hidden = true;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
